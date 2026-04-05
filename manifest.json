@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Kinerja BKN Helper",
+  "version": "1.0",
+  "description": "Assistant for Kinerja BKN input automation",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://kinerja.bkn.go.id/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
